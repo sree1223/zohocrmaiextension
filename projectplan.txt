@@ -1,0 +1,119 @@
+Zoho CRM Chrome Extension – Feature Blueprint
+
+## ✅ COMPLETED FEATURES
+
+### 1. Lead Extraction & Management System
+- ✅ **Web Lead Extraction**: AI-powered lead extraction from any webpage using Gemini AI
+- ✅ **Dashboard Interface**: Comprehensive lead management dashboard with session tracking
+- ✅ **Lead Selection**: Multi-select functionality with bulk operations
+- ✅ **Zoho CRM Integration**: Direct lead creation in Zoho CRM via API calls
+- ✅ **Chrome Storage**: Persistent lead storage with session management
+- ✅ **CSRF Token Handling**: Automatic CSRF token extraction from Zoho CRM pages
+- ✅ **Error Handling**: Comprehensive error handling and user feedback
+
+### 2. AI-Powered Features
+- ✅ **Lead Analysis**: AI analysis of extracted leads
+- ✅ **Email Generation**: AI-generated follow-up emails
+- ✅ **Task Suggestions**: AI-generated task recommendations
+- ✅ **Risk Assessment**: AI-powered risk analysis
+- ✅ **Opportunity Analysis**: AI opportunity identification
+
+## 🚧 IN PROGRESS FEATURES
+
+### 3. Contact & Lead Management
+
+Goal: Quickly access and update lead/contact info without leaving the CRM page.
+
+Quick Contact/Lead Preview (new): Hover over a contact/lead → see key info (phone, email, recent deals, last activity).
+
+Recent Interaction Snapshot (new): Show last 3–5 emails/calls/notes for the lead.
+
+Quick Activity Log (new): Add a note or log a call from the popup without opening full record.
+
+Smart Field Suggestions (your liked 1.2): Suggest values for fields when creating leads/deals based on CRM patterns.
+
+
+
+---
+
+2. Email & Communication Enhancements
+
+Goal: Reduce friction in outreach, make email tasks faster.
+
+Email Drafting in CRM (your liked 2.1): Generate personalized email draft using lead info, ready to send.
+
+Email Reply Suggestions (your liked 2.2): Suggest short, relevant replies for received emails.
+
+Email Template Picker (new): Recommend templates based on lead stage or deal type.
+
+One-Click Email Send (new): Send emails directly via CRM without leaving page.
+
+
+
+---
+
+3. Task & Follow-up Helpers
+
+Goal: Ensure leads/deals never go cold and tasks are easy to create.
+
+Quick Task Creation (new): Suggest follow-ups based on last activity.
+
+Task Shortcuts (new): Buttons to create call/email/meeting tasks in one click.
+
+Due Date Suggestions (new): Suggest optimal follow-up dates using lead engagement patterns.
+
+
+
+---
+
+4. Data Fetching & Inline Tools
+
+Goal: Make CRM data accessible instantly; reduce navigation friction.
+
+One-Click Data Fetch (your liked 4.1): Pull lead/deal/contact info without opening full record.
+
+Quick Lookup / Cross-Reference (your liked 4.2): Fetch details about a company/contact/deal in one click.
+
+Inline Deal Summary (new): Show all deals for a lead in a popup.
+
+Company Info Fetch (new): Pull company details from CRM or public APIs.
+
+Inline Related Records (new): Show related contacts, deals, notes for a lead.
+
+
+
+---
+
+5. Clipboard & Contextual Intelligence
+
+Goal: Capture leads and notes faster from browser context.
+
+Auto Lead Creation (new): Detect copied email/text from web pages → pre-fill CRM lead creation form.
+
+Highlight & Save (new): Highlight text on a web page → create note/task in CRM.
+
+Link Recognition (new): Detect company/contact names in browser → suggest adding as lead/contact.
+
+
+
+
+
+
+
+
+Implementation Notes
+
+No local DB needed: Works entirely via Zoho API calls using OAuth or session cookies.
+
+Lightweight UI: Popups/sidebars to avoid blocking CRM interface.
+
+Feasible AI usage: Only lightweight suggestions, template-based content, or summary generation.
+
+Focus on speed: Fetch & show info instantly → save clicks, reduce friction.
+
+
+
+---
+
+✅ Summary:
+This blueprint combines your previously liked features with new practical ideas. Every feature is API-feasible, immediately useful, and doesn’t require heavy local AI or storage.

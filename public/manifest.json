@@ -1,0 +1,54 @@
+{
+  "manifest_version": 3,
+  "name": "Zoho CRM AI Assistant",
+  "version": "1.1.0",
+  "description": "AI-powered Chrome extension for Zoho CRM with dynamic data fetching and analysis",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "scripting",
+    "tabs",
+    "sidePanel"
+  ],
+  "host_permissions": [
+    "<all_urls>",
+    "https://crm.zoho.in/*",
+    "https://crm.zoho.com/*", 
+    "https://crm.zoho.eu/*",
+    "https://generativelanguage.googleapis.com/*"
+  ],
+  "action": {
+    "default_popup": "src/popup/popup.html",
+    "default_title": "Lead Extractor"
+  },
+  "side_panel": {
+    "default_path": "src/sidepanel/sidepanel.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://crm.zoho.in/*", "https://crm.zoho.com/*", "https://crm.zoho.eu/*"],
+      "js": ["content-isolated.js"],
+      "run_at": "document_end"
+    },
+    {
+      "matches": ["https://crm.zoho.in/*", "https://crm.zoho.com/*", "https://crm.zoho.eu/*"],
+      "js": ["content-main.js"],
+      "world": "MAIN",
+      "run_at": "document_end"
+    },
+    {
+      "matches": ["https://crm.zoho.in/*", "https://crm.zoho.com/*", "https://crm.zoho.eu/*"],
+      "js": ["floatingUI-new.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["*"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

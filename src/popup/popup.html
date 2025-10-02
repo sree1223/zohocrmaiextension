@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lead Extractor</title>
+    <link href="./popup.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100">
+    <div id="popup-root" class="p-4">
+        <div class="flex flex-col space-y-4">
+            <h1 class="text-xl font-bold text-gray-800">Lead Extractor</h1>
+            
+            <!-- Main Actions -->
+            <div class="space-y-2">
+                <button id="extractLeads" class="w-full py-2 px-4 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors">
+                    Extract Leads from Current Page
+                </button>
+                <button id="viewDashboard" class="w-full py-2 px-4 bg-gray-600 text-white rounded-lg hover:bg-gray-700 transition-colors">
+                    View Leads Dashboard
+                </button>
+            </div>
+
+            <!-- Status -->
+            <div id="status" class="text-sm text-gray-600"></div>
+        </div>
+    </div>
+    <script type="module" src="./popup.jsx"></script>
+</body>
+</html>

@@ -1,0 +1,266 @@
+/* Created Leads Table Wrapper */
+.created-leads-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  height: 100%;
+  padding: 16px;
+}
+
+.created-leads-container {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Header and Controls */
+.created-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.created-header {
+  margin: 0;
+}
+
+.created-header h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #1f2937;
+}
+
+/* Table Container */
+.created-table-container {
+  overflow: auto;
+  flex: 1;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  background: white;
+}
+
+/* Compact Table Styles */
+.created-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+
+.created-table.compact th {
+  background: #f8fafc;
+  padding: 10px 12px;
+  text-align: left;
+  color: #64748b;
+  font-weight: 500;
+  font-size: 13px;
+  border-bottom: 1px solid #e2e8f0;
+  white-space: nowrap;
+}
+
+.created-table.compact td {
+  padding: 8px 12px;
+  font-size: 13px;
+  border-bottom: 1px solid #e2e8f0;
+  color: #334155;
+  max-width: 200px;
+}
+
+.created-table.compact .sortable {
+  cursor: pointer;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.created-table.compact .sortable:hover {
+  background: #e5e7eb;
+}
+
+.created-table tbody tr {
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.created-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.created-table tbody tr.expanded {
+  background: #f0f9ff;
+}
+
+/* Cell Styles */
+.company-name-compact {
+  font-weight: 500;
+  color: #1f2937;
+}
+
+.email-cell a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.email-cell a:hover {
+  text-decoration: underline;
+}
+
+.crm-id-cell {
+  font-family: 'Courier New', monospace;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.no-results {
+  text-align: center;
+  padding: 40px 20px !important;
+  color: #6b7280;
+  font-style: italic;
+}
+
+/* Status Badge */
+.status-badge {
+  padding: 0.25rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-transform: capitalize;
+  display: inline-block;
+}
+
+.status-badge.success {
+  background: #dcfce7;
+  color: #166534;
+}
+
+/* Expanded Row Details */
+.expanded-details td {
+  padding: 0 !important;
+  background: #f9fafb;
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.detail-section {
+  background: white;
+  padding: 16px;
+  border-radius: 6px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.detail-section h4 {
+  margin: 0 0 12px 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #374151;
+  border-bottom: 2px solid #e5e7eb;
+  padding-bottom: 8px;
+}
+
+.detail-section p {
+  margin: 8px 0;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #4b5563;
+}
+
+.detail-section strong {
+  color: #1f2937;
+  font-weight: 500;
+  margin-right: 8px;
+}
+
+/* Action Buttons */
+.actions-cell {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.action-btn {
+  padding: 4px 8px;
+  border-radius: 0.25rem;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s;
+}
+
+.action-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.action-btn.view {
+  background: #dbeafe;
+  color: #1e40af;
+  font-size: 16px;
+  min-width: 28px;
+}
+
+.action-btn.view:hover {
+  background: #bfdbfe;
+}
+
+.action-btn.crm {
+  background: #dbeafe;
+  color: #1e40af;
+  font-size: 16px;
+  min-width: 28px;
+}
+
+.action-btn.crm:hover {
+  background: #bfdbfe;
+}
+
+.action-btn.delete {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.action-btn.delete:hover:not(:disabled) {
+  background: #fecaca;
+}
+
+/* Empty State */
+.no-selection {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.no-selection p {
+  margin: 12px 0;
+  color: #6b7280;
+  font-size: 1rem;
+}
+
+.no-selection p:first-child {
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: #374151;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .created-controls {
+    gap: 8px;
+  }
+
+  .created-header h2 {
+    font-size: 1.25rem;
+  }
+
+  .details-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .created-table.compact th,
+  .created-table.compact td {
+    padding: 6px 8px;
+    font-size: 12px;
+  }
+}
